@@ -1,7 +1,7 @@
 
 <x-app-layout>
     <x-slot name="header">
-        <h2 style="font-size: 20px; font-weight: 600; color: #52655c;">
+        <h2 style="font-size: 20px; font-weight: 700; color: #52655c;">
             Dashboard SmartInventory F&B
         </h2>
     </x-slot>
